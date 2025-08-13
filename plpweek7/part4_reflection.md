@@ -1,0 +1,3 @@
+## Ethical Reflection
+
+In a recent project involving predictive analytics for student performance, I ensured ethical AI principles by anonymizing sensitive data, obtaining informed consent, and regularly auditing for bias. For future projects, I will prioritize transparency, involve diverse stakeholders, and use fairness metrics to guide model development and deployment. I will also document all decisions, ensure explainability, and comply with relevant regulations to uphold ethical standards.
